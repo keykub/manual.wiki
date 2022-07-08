@@ -3,4 +3,10 @@ Keykub is keycap molding system inspired by Z-butt
 # Basic Instruction
 
 ## Making Silicone Mold
+### Tools required
+### Basin Precaution
+### Instruction
 ## Casting Resin
+### Tools required
+### Basin Precaution
+### Instruction
