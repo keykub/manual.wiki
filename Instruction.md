@@ -4,6 +4,7 @@ Assemble **Cavity**
 ![KEYKUB](https://user-images.githubusercontent.com/50735533/217188325-4db1c1ed-950b-4ec0-99b8-424832d9cb26.gif)
 
 Assemble/Disassemble **Master Base**
+![Sequence 01_19](https://user-images.githubusercontent.com/50735533/217539761-e036feb2-8cf5-46d7-89a2-a4fe823b1c4d.gif)
 
 ![1 Assembly - Master Base](https://user-images.githubusercontent.com/50735533/217205097-96d33b49-7b48-43d2-b36a-d5537a2269bc.gif)
 
