@@ -10,3 +10,7 @@ Assemble/Disassemble **Master Base**
 Assemble/Disassemble **Mold Box** & **Clone Box**
 
 ![1 Assemble - Mold Box](https://user-images.githubusercontent.com/50735533/217545916-b56c685d-4108-4dc1-ae58-afdd6b69d5af.gif)
+
+Assemble/Disassemble **Cavity** and **Master Base** in **Mold Box**
+
+![1 Assemble - Cavity and Master Base in Mold Box](https://user-images.githubusercontent.com/50735533/217804497-706f7906-e413-4b9d-8833-5a1dcbb247a1.gif)
