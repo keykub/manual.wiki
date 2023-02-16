@@ -14,3 +14,17 @@
 ### Assemble Cavity and Master Base in Mold Box
 
 ![ezgif com-optimize (1)](https://user-images.githubusercontent.com/50735533/217810759-35b2dfbb-1d2d-4920-98ac-84de8344f086.gif)
+
+# Cloning
+
+Cloning is to copy the printed master by creating mold and then casting resin from it. This process will help preserve the detail and quality of the Master Model, You can clone your Cavity, Master base, Sculpt base, etc. 
+
+## Preparing Master in Clone Box
+### Cavity
+### Master Base
+
+![1 Assembly Clone - Master Base in Clone Box ](https://user-images.githubusercontent.com/50735533/219294002-9dcbcb78-407c-49bd-809e-e1aa0792a231.gif)
+
+### Clone Base
+
+### Reservior
